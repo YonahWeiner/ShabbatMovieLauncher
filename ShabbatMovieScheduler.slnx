@@ -1,3 +1,9 @@
 <Solution>
-  <Project Path="ShabbatMovieScheduler.csproj" Id="a5f57d93-e6a1-41ac-9271-c4f4791a56a1" />
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="ShabbatMovieScheduler.csproj" Id="a5f57d93-e6a1-41ac-9271-c4f4791a56a1">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
 </Solution>
